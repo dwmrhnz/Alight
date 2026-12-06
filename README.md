@@ -21,7 +21,7 @@ Alight is built strictly local-first and FOSS-compliant:
 
 | Permission | Purpose |
 | :--- | :--- |
-| `ACCESS_FINE_LOCATION`, `ACCESS_COARSE_LOCATION` | Computes real-time Haversine/WGS84 distance to your target KRL station while tracking is active. |
+| `ACCESS_FINE_LOCATION`, `ACCESS_COARSE_LOCATION` | Computes real-time Haversine distance to your target KRL station while tracking is active. |
 | `FOREGROUND_SERVICE`, `FOREGROUND_SERVICE_LOCATION` | Keeps active station tracking running inside a visible foreground service while your screen is off during your commute. |
 | `POST_NOTIFICATIONS` | Shows persistent live distance updates and arrival alerts on Android 13+ (API 33+). |
 | `VIBRATE` | Drives Early Warning, Final Alarm, and vibrate-only fallback haptics when no private audio output is attached. |
@@ -36,7 +36,6 @@ Alight is built strictly local-first and FOSS-compliant:
 ### Toolchain
 
 - **JDK:** JDK 25 or Android Studio bundled JBR (compiles to JVM target 17).
-  - Note: `gradle.properties` sets `org.gradle.java.home` to the default Windows Android Studio JBR path (`C:/Program Files/Android/Android Studio/jbr`). On Linux, macOS, CI, or F-Droid build servers, override it with `-Dorg.gradle.java.home=/path/to/jdk` or remove that line from `gradle.properties`.
 - **Android SDK:** Platform 37 (`compileSdk = 37`).
 - **Build system:** Included Gradle Wrapper (`Gradle 9.7.1`, `AGP 9.5.3`, `Kotlin 2.3.21`).
 
