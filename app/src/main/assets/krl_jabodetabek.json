@@ -1,0 +1,889 @@
+{
+  "lines": [
+    {
+      "id": "bogor",
+      "name": "Bogor",
+      "colorHex": "#EF4444"
+    },
+    {
+      "id": "cikarang",
+      "name": "Cikarang",
+      "colorHex": "#3B82F6"
+    },
+    {
+      "id": "rangkasbitung",
+      "name": "Rangkasbitung",
+      "colorHex": "#22C55E"
+    },
+    {
+      "id": "tangerang",
+      "name": "Tangerang",
+      "colorHex": "#F59E0B"
+    },
+    {
+      "id": "tanjung_priok",
+      "name": "Tanjung Priok",
+      "colorHex": "#EC4899"
+    }
+  ],
+  "stations": [
+    {
+      "id": "jakk",
+      "code": "JAKK",
+      "name": "Jakarta Kota",
+      "lineIds": [
+        "bogor",
+        "tanjung_priok"
+      ],
+      "latitude": -6.137583,
+      "longitude": 106.81462
+    },
+    {
+      "id": "jay",
+      "code": "JAY",
+      "name": "Jayakarta",
+      "lineIds": [
+        "bogor"
+      ],
+      "latitude": -6.141339,
+      "longitude": 106.823084
+    },
+    {
+      "id": "mgb",
+      "code": "MGB",
+      "name": "Mangga Besar",
+      "lineIds": [
+        "bogor"
+      ],
+      "latitude": -6.149797,
+      "longitude": 106.826994
+    },
+    {
+      "id": "sw",
+      "code": "SW",
+      "name": "Sawah Besar",
+      "lineIds": [
+        "bogor"
+      ],
+      "latitude": -6.160667,
+      "longitude": 106.827643
+    },
+    {
+      "id": "jua",
+      "code": "JUA",
+      "name": "Juanda",
+      "lineIds": [
+        "bogor"
+      ],
+      "latitude": -6.166675,
+      "longitude": 106.830461
+    },
+    {
+      "id": "gdd",
+      "code": "GDD",
+      "name": "Gondangdia",
+      "lineIds": [
+        "bogor"
+      ],
+      "latitude": -6.185911,
+      "longitude": 106.832566
+    },
+    {
+      "id": "cki",
+      "code": "CKI",
+      "name": "Cikini",
+      "lineIds": [
+        "bogor"
+      ],
+      "latitude": -6.198517,
+      "longitude": 106.841243
+    },
+    {
+      "id": "mri",
+      "code": "MRI",
+      "name": "Manggarai",
+      "lineIds": [
+        "bogor",
+        "cikarang",
+        "rangkasbitung"
+      ],
+      "latitude": -6.21017,
+      "longitude": 106.849935
+    },
+    {
+      "id": "teb",
+      "code": "TEB",
+      "name": "Tebet",
+      "lineIds": [
+        "bogor"
+      ],
+      "latitude": -6.226398,
+      "longitude": 106.858439
+    },
+    {
+      "id": "cw",
+      "code": "CW",
+      "name": "Cawang",
+      "lineIds": [
+        "bogor"
+      ],
+      "latitude": -6.242073,
+      "longitude": 106.858677
+    },
+    {
+      "id": "drn",
+      "code": "DRN",
+      "name": "Duren Kalibata",
+      "lineIds": [
+        "bogor"
+      ],
+      "latitude": -6.255201,
+      "longitude": 106.855167
+    },
+    {
+      "id": "psmb",
+      "code": "PSMB",
+      "name": "Pasar Minggu Baru",
+      "lineIds": [
+        "bogor"
+      ],
+      "latitude": -6.262798,
+      "longitude": 106.851796
+    },
+    {
+      "id": "psm",
+      "code": "PSM",
+      "name": "Pasar Minggu",
+      "lineIds": [
+        "bogor"
+      ],
+      "latitude": -6.283332,
+      "longitude": 106.844856
+    },
+    {
+      "id": "tnt",
+      "code": "TNT",
+      "name": "Tanjung Barat",
+      "lineIds": [
+        "bogor"
+      ],
+      "latitude": -6.308041,
+      "longitude": 106.838949
+    },
+    {
+      "id": "lna",
+      "code": "LNA",
+      "name": "Lenteng Agung",
+      "lineIds": [
+        "bogor"
+      ],
+      "latitude": -6.330308,
+      "longitude": 106.834679
+    },
+    {
+      "id": "up",
+      "code": "UP",
+      "name": "Universitas Pancasila",
+      "lineIds": [
+        "bogor"
+      ],
+      "latitude": -6.339345,
+      "longitude": 106.834263
+    },
+    {
+      "id": "ui",
+      "code": "UI",
+      "name": "Universitas Indonesia",
+      "lineIds": [
+        "bogor"
+      ],
+      "latitude": -6.360431,
+      "longitude": 106.831782
+    },
+    {
+      "id": "poc",
+      "code": "POC",
+      "name": "Pondok Cina",
+      "lineIds": [
+        "bogor"
+      ],
+      "latitude": -6.369059,
+      "longitude": 106.832084
+    },
+    {
+      "id": "dpb",
+      "code": "DPB",
+      "name": "Depok Baru",
+      "lineIds": [
+        "bogor"
+      ],
+      "latitude": -6.391129,
+      "longitude": 106.821641
+    },
+    {
+      "id": "dp",
+      "code": "DP",
+      "name": "Depok",
+      "lineIds": [
+        "bogor"
+      ],
+      "latitude": -6.404826,
+      "longitude": 106.817084
+    },
+    {
+      "id": "cta",
+      "code": "CTA",
+      "name": "Citayam",
+      "lineIds": [
+        "bogor"
+      ],
+      "latitude": -6.448824,
+      "longitude": 106.802362
+    },
+    {
+      "id": "bjd",
+      "code": "BJD",
+      "name": "Bojong Gede",
+      "lineIds": [
+        "bogor"
+      ],
+      "latitude": -6.493234,
+      "longitude": 106.795025
+    },
+    {
+      "id": "clt",
+      "code": "CLT",
+      "name": "Cilebut",
+      "lineIds": [
+        "bogor"
+      ],
+      "latitude": -6.530724,
+      "longitude": 106.800688
+    },
+    {
+      "id": "boo",
+      "code": "BOO",
+      "name": "Bogor",
+      "lineIds": [
+        "bogor"
+      ],
+      "latitude": -6.594289,
+      "longitude": 106.790769
+    },
+    {
+      "id": "pdrg",
+      "code": "PDRG",
+      "name": "Pondok Rajeg",
+      "lineIds": [
+        "bogor"
+      ],
+      "latitude": -6.460783,
+      "longitude": 106.824296
+    },
+    {
+      "id": "cbn",
+      "code": "CBN",
+      "name": "Cibinong",
+      "lineIds": [
+        "bogor"
+      ],
+      "latitude": -6.464248,
+      "longitude": 106.85252
+    },
+    {
+      "id": "nmo",
+      "code": "NMO",
+      "name": "Nambo",
+      "lineIds": [
+        "bogor"
+      ],
+      "latitude": -6.466282,
+      "longitude": 106.906269
+    },
+    {
+      "id": "sud",
+      "code": "SUD",
+      "name": "Sudirman",
+      "lineIds": [
+        "cikarang"
+      ],
+      "latitude": -6.202408,
+      "longitude": 106.823449
+    },
+    {
+      "id": "karet",
+      "code": "KAT",
+      "name": "Karet",
+      "lineIds": [
+        "cikarang"
+      ],
+      "latitude": -6.20088,
+      "longitude": 106.816
+    },
+    {
+      "id": "bnc",
+      "code": "BNC",
+      "name": "BNI City",
+      "lineIds": [
+        "cikarang",
+        "tangerang"
+      ],
+      "latitude": -6.201594,
+      "longitude": 106.819717
+    },
+    {
+      "id": "ak",
+      "code": "AK",
+      "name": "Angke",
+      "lineIds": [
+        "cikarang"
+      ],
+      "latitude": -6.144737,
+      "longitude": 106.800779
+    },
+    {
+      "id": "kpb",
+      "code": "KPB",
+      "name": "Kampung Bandan",
+      "lineIds": [
+        "bogor",
+        "cikarang",
+        "tanjung_priok"
+      ],
+      "latitude": -6.132702,
+      "longitude": 106.828487
+    },
+    {
+      "id": "rjw",
+      "code": "RJW",
+      "name": "Rajawali",
+      "lineIds": [
+        "cikarang"
+      ],
+      "latitude": -6.145087,
+      "longitude": 106.836813
+    },
+    {
+      "id": "kmo",
+      "code": "KMO",
+      "name": "Kemayoran",
+      "lineIds": [
+        "cikarang"
+      ],
+      "latitude": -6.161678,
+      "longitude": 106.84152
+    },
+    {
+      "id": "pse",
+      "code": "PSE",
+      "name": "Pasar Senen",
+      "lineIds": [
+        "cikarang"
+      ],
+      "latitude": -6.174423,
+      "longitude": 106.844574
+    },
+    {
+      "id": "gst",
+      "code": "GST",
+      "name": "Gang Sentiong",
+      "lineIds": [
+        "cikarang"
+      ],
+      "latitude": -6.186038,
+      "longitude": 106.850763
+    },
+    {
+      "id": "kmt",
+      "code": "KMT",
+      "name": "Kramat",
+      "lineIds": [
+        "cikarang"
+      ],
+      "latitude": -6.193566,
+      "longitude": 106.85645
+    },
+    {
+      "id": "pok",
+      "code": "POK",
+      "name": "Pondok Jati",
+      "lineIds": [
+        "cikarang"
+      ],
+      "latitude": -6.209124,
+      "longitude": 106.862342
+    },
+    {
+      "id": "mtr",
+      "code": "MTR",
+      "name": "Matraman",
+      "lineIds": [
+        "cikarang"
+      ],
+      "latitude": -6.212567,
+      "longitude": 106.859753
+    },
+    {
+      "id": "jng",
+      "code": "JNG",
+      "name": "Jatinegara",
+      "lineIds": [
+        "cikarang"
+      ],
+      "latitude": -6.214925,
+      "longitude": 106.870339
+    },
+    {
+      "id": "kld",
+      "code": "KLD",
+      "name": "Klender",
+      "lineIds": [
+        "cikarang"
+      ],
+      "latitude": -6.213319,
+      "longitude": 106.899413
+    },
+    {
+      "id": "bua",
+      "code": "BUA",
+      "name": "Buaran",
+      "lineIds": [
+        "cikarang"
+      ],
+      "latitude": -6.215606,
+      "longitude": 106.92316
+    },
+    {
+      "id": "kldb",
+      "code": "KLDB",
+      "name": "Klender Baru",
+      "lineIds": [
+        "cikarang"
+      ],
+      "latitude": -6.217659,
+      "longitude": 106.940183
+    },
+    {
+      "id": "cuk",
+      "code": "CUK",
+      "name": "Cakung",
+      "lineIds": [
+        "cikarang"
+      ],
+      "latitude": -6.219081,
+      "longitude": 106.952479
+    },
+    {
+      "id": "kri",
+      "code": "KRI",
+      "name": "Kranji",
+      "lineIds": [
+        "cikarang"
+      ],
+      "latitude": -6.224513,
+      "longitude": 106.979827
+    },
+    {
+      "id": "bks",
+      "code": "BKS",
+      "name": "Bekasi",
+      "lineIds": [
+        "cikarang"
+      ],
+      "latitude": -6.236214,
+      "longitude": 106.998744
+    },
+    {
+      "id": "bkst",
+      "code": "BKST",
+      "name": "Bekasi Timur",
+      "lineIds": [
+        "cikarang"
+      ],
+      "latitude": -6.246795,
+      "longitude": 107.018105
+    },
+    {
+      "id": "tb",
+      "code": "TB",
+      "name": "Tambun",
+      "lineIds": [
+        "cikarang"
+      ],
+      "latitude": -6.25855,
+      "longitude": 107.055804
+    },
+    {
+      "id": "cit",
+      "code": "CIT",
+      "name": "Cibitung",
+      "lineIds": [
+        "cikarang"
+      ],
+      "latitude": -6.261825,
+      "longitude": 107.083798
+    },
+    {
+      "id": "tlm",
+      "code": "TLM",
+      "name": "Metland Telagamurni",
+      "lineIds": [
+        "cikarang"
+      ],
+      "latitude": -6.257474,
+      "longitude": 107.111227
+    },
+    {
+      "id": "ckr",
+      "code": "CKR",
+      "name": "Cikarang",
+      "lineIds": [
+        "cikarang"
+      ],
+      "latitude": -6.255314,
+      "longitude": 107.145073
+    },
+    {
+      "id": "thb",
+      "code": "THB",
+      "name": "Tanah Abang",
+      "lineIds": [
+        "rangkasbitung",
+        "cikarang"
+      ],
+      "latitude": -6.185713,
+      "longitude": 106.810894
+    },
+    {
+      "id": "plm",
+      "code": "PLM",
+      "name": "Palmerah",
+      "lineIds": [
+        "rangkasbitung"
+      ],
+      "latitude": -6.20792,
+      "longitude": 106.797232
+    },
+    {
+      "id": "kby",
+      "code": "KBY",
+      "name": "Kebayoran",
+      "lineIds": [
+        "rangkasbitung"
+      ],
+      "latitude": -6.23723,
+      "longitude": 106.782534
+    },
+    {
+      "id": "pdj",
+      "code": "PDJ",
+      "name": "Pondok Ranji",
+      "lineIds": [
+        "rangkasbitung"
+      ],
+      "latitude": -6.276683,
+      "longitude": 106.744693
+    },
+    {
+      "id": "jmu",
+      "code": "JMU",
+      "name": "Jurangmangu",
+      "lineIds": [
+        "rangkasbitung"
+      ],
+      "latitude": -6.288582,
+      "longitude": 106.729146
+    },
+    {
+      "id": "sdm",
+      "code": "SDM",
+      "name": "Sudimara",
+      "lineIds": [
+        "rangkasbitung"
+      ],
+      "latitude": -6.296844,
+      "longitude": 106.712647
+    },
+    {
+      "id": "ru",
+      "code": "RU",
+      "name": "Rawa Buntu",
+      "lineIds": [
+        "rangkasbitung"
+      ],
+      "latitude": -6.314884,
+      "longitude": 106.676152
+    },
+    {
+      "id": "srp",
+      "code": "SRP",
+      "name": "Serpong",
+      "lineIds": [
+        "rangkasbitung"
+      ],
+      "latitude": -6.320153,
+      "longitude": 106.665584
+    },
+    {
+      "id": "csk",
+      "code": "CSK",
+      "name": "Cisauk",
+      "lineIds": [
+        "rangkasbitung"
+      ],
+      "latitude": -6.324445,
+      "longitude": 106.641626
+    },
+    {
+      "id": "cyr",
+      "code": "CYR",
+      "name": "Cicayur",
+      "lineIds": [
+        "rangkasbitung"
+      ],
+      "latitude": -6.329683,
+      "longitude": 106.618971
+    },
+    {
+      "id": "jtk",
+      "code": "JTK",
+      "name": "Jatake",
+      "lineIds": [
+        "rangkasbitung"
+      ],
+      "latitude": -6.334994,
+      "longitude": 106.606613
+    },
+    {
+      "id": "prp",
+      "code": "PRP",
+      "name": "Parung Panjang",
+      "lineIds": [
+        "rangkasbitung"
+      ],
+      "latitude": -6.344344,
+      "longitude": 106.569846
+    },
+    {
+      "id": "cjt",
+      "code": "CJT",
+      "name": "Cilejit",
+      "lineIds": [
+        "rangkasbitung"
+      ],
+      "latitude": -6.354265,
+      "longitude": 106.509643
+    },
+    {
+      "id": "dar",
+      "code": "DAR",
+      "name": "Daru",
+      "lineIds": [
+        "rangkasbitung"
+      ],
+      "latitude": -6.33797,
+      "longitude": 106.492563
+    },
+    {
+      "id": "tej",
+      "code": "TEJ",
+      "name": "Tenjo",
+      "lineIds": [
+        "rangkasbitung"
+      ],
+      "latitude": -6.327318,
+      "longitude": 106.461659
+    },
+    {
+      "id": "tgs",
+      "code": "TGS",
+      "name": "Tigaraksa",
+      "lineIds": [
+        "rangkasbitung"
+      ],
+      "latitude": -6.328836,
+      "longitude": 106.43406
+    },
+    {
+      "id": "cky",
+      "code": "CKY",
+      "name": "Cikoya",
+      "lineIds": [
+        "rangkasbitung"
+      ],
+      "latitude": -6.335738,
+      "longitude": 106.411655
+    },
+    {
+      "id": "mj",
+      "code": "MJ",
+      "name": "Maja",
+      "lineIds": [
+        "rangkasbitung"
+      ],
+      "latitude": -6.332503,
+      "longitude": 106.396479
+    },
+    {
+      "id": "ctr",
+      "code": "CTR",
+      "name": "Citeras",
+      "lineIds": [
+        "rangkasbitung"
+      ],
+      "latitude": -6.335058,
+      "longitude": 106.332669
+    },
+    {
+      "id": "rk",
+      "code": "RK",
+      "name": "Rangkasbitung",
+      "lineIds": [
+        "rangkasbitung"
+      ],
+      "latitude": -6.352779,
+      "longitude": 106.251525
+    },
+    {
+      "id": "du",
+      "code": "DU",
+      "name": "Duri",
+      "lineIds": [
+        "tangerang",
+        "cikarang"
+      ],
+      "latitude": -6.155276,
+      "longitude": 106.801297
+    },
+    {
+      "id": "ggl",
+      "code": "GGL",
+      "name": "Grogol",
+      "lineIds": [
+        "tangerang"
+      ],
+      "latitude": -6.162035,
+      "longitude": 106.78961
+    },
+    {
+      "id": "psg",
+      "code": "PSG",
+      "name": "Pesing",
+      "lineIds": [
+        "tangerang"
+      ],
+      "latitude": -6.161252,
+      "longitude": 106.771908
+    },
+    {
+      "id": "tko",
+      "code": "TKO",
+      "name": "Taman Kota",
+      "lineIds": [
+        "tangerang"
+      ],
+      "latitude": -6.158627,
+      "longitude": 106.756573
+    },
+    {
+      "id": "boi",
+      "code": "BOI",
+      "name": "Bojong Indah",
+      "lineIds": [
+        "tangerang"
+      ],
+      "latitude": -6.160214,
+      "longitude": 106.736134
+    },
+    {
+      "id": "rw",
+      "code": "RW",
+      "name": "Rawa Buaya",
+      "lineIds": [
+        "tangerang"
+      ],
+      "latitude": -6.162744,
+      "longitude": 106.722754
+    },
+    {
+      "id": "kds",
+      "code": "KDS",
+      "name": "Kalideres",
+      "lineIds": [
+        "tangerang"
+      ],
+      "latitude": -6.165966,
+      "longitude": 106.703728
+    },
+    {
+      "id": "pi",
+      "code": "PI",
+      "name": "Poris",
+      "lineIds": [
+        "tangerang"
+      ],
+      "latitude": -6.169735,
+      "longitude": 106.680752
+    },
+    {
+      "id": "bpr",
+      "code": "BPR",
+      "name": "Batu Ceper",
+      "lineIds": [
+        "tangerang"
+      ],
+      "latitude": -6.172027,
+      "longitude": 106.665287
+    },
+    {
+      "id": "tti",
+      "code": "TTI",
+      "name": "Tanah Tinggi",
+      "lineIds": [
+        "tangerang"
+      ],
+      "latitude": -6.17517,
+      "longitude": 106.64671
+    },
+    {
+      "id": "tng",
+      "code": "TNG",
+      "name": "Tangerang",
+      "lineIds": [
+        "tangerang"
+      ],
+      "latitude": -6.176975,
+      "longitude": 106.632011
+    },
+    {
+      "id": "ac",
+      "code": "AC",
+      "name": "Ancol",
+      "lineIds": [
+        "tanjung_priok"
+      ],
+      "latitude": -6.128115,
+      "longitude": 106.845137
+    },
+    {
+      "id": "jis",
+      "code": "JIS",
+      "name": "Jakarta International Stadium",
+      "lineIds": [
+        "tanjung_priok"
+      ],
+      "latitude": -6.122821,
+      "longitude": 106.86136
+    },
+    {
+      "id": "tpk",
+      "code": "TPK",
+      "name": "Tanjung Priok",
+      "lineIds": [
+        "tanjung_priok"
+      ],
+      "latitude": -6.110691,
+      "longitude": 106.881498
+    }
+  ]
+}

@@ -1,0 +1,1130 @@
+[
+  {
+    "name": "ASEAN Headquarters",
+    "ref": "",
+    "operator": "MRT Jakarta",
+    "network": "MRT Jakarta",
+    "lat": -6.238774,
+    "lon": 106.798446
+  },
+  {
+    "name": "Ancol",
+    "ref": "",
+    "operator": "KAI Commuter",
+    "network": "KAI Commuter",
+    "lat": -6.128115,
+    "lon": 106.845137
+  },
+  {
+    "name": "Angke",
+    "ref": "",
+    "operator": "KAI Commuter",
+    "network": "KAI Commuter",
+    "lat": -6.144737,
+    "lon": 106.800779
+  },
+  {
+    "name": "BNI City",
+    "ref": "",
+    "operator": "KAI Commuter",
+    "network": "KAI Commuter",
+    "lat": -6.201594,
+    "lon": 106.819717
+  },
+  {
+    "name": "Bandara Soekarno-Hatta",
+    "ref": "",
+    "operator": "KAI Commuter",
+    "network": "KAI Commuter",
+    "lat": -6.127279,
+    "lon": 106.652516
+  },
+  {
+    "name": "Bandara Soekarno-Hatta",
+    "ref": "",
+    "operator": "Injourney Airports",
+    "network": "Kalayang Bandar Udara",
+    "lat": -6.127128,
+    "lon": 106.652947
+  },
+  {
+    "name": "Batu Ceper",
+    "ref": "",
+    "operator": "KAI Commuter",
+    "network": "KAI Commuter",
+    "lat": -6.172027,
+    "lon": 106.665287
+  },
+  {
+    "name": "Batutulis",
+    "ref": "",
+    "operator": "KAI",
+    "network": "KAI",
+    "lat": -6.626143,
+    "lon": 106.80974
+  },
+  {
+    "name": "Bekasi",
+    "ref": "",
+    "operator": "KAI",
+    "network": "KAI",
+    "lat": -6.236214,
+    "lon": 106.998744
+  },
+  {
+    "name": "Bekasi Barat",
+    "ref": "",
+    "operator": "PT Kereta Api Indonesia (Persero), Divisi LRT Jabodebek",
+    "network": "LRT Jabodebek",
+    "lat": -6.252949,
+    "lon": 106.990424
+  },
+  {
+    "name": "Bekasi Timur",
+    "ref": "",
+    "operator": "KAI Commuter",
+    "network": "KAI Commuter",
+    "lat": -6.246795,
+    "lon": 107.018105
+  },
+  {
+    "name": "Bendungan Hilir",
+    "ref": "",
+    "operator": "MRT Jakarta",
+    "network": "MRT Jakarta",
+    "lat": -6.215026,
+    "lon": 106.817948
+  },
+  {
+    "name": "Blok A VISA",
+    "ref": "",
+    "operator": "MRT Jakarta",
+    "network": "MRT Jakarta",
+    "lat": -6.255779,
+    "lon": 106.79714
+  },
+  {
+    "name": "Blok M BCA",
+    "ref": "",
+    "operator": "MRT Jakarta",
+    "network": "MRT Jakarta",
+    "lat": -6.244464,
+    "lon": 106.798133
+  },
+  {
+    "name": "Bogor",
+    "ref": "",
+    "operator": "KAI Commuter",
+    "network": "KAI Commuter",
+    "lat": -6.594289,
+    "lon": 106.790769
+  },
+  {
+    "name": "Bogor Paledang",
+    "ref": "",
+    "operator": "KAI",
+    "network": "KAI",
+    "lat": -6.597852,
+    "lon": 106.790669
+  },
+  {
+    "name": "Bojong Indah",
+    "ref": "BOI",
+    "operator": "KAI Commuter",
+    "network": "KAI Commuter",
+    "lat": -6.160214,
+    "lon": 106.736134
+  },
+  {
+    "name": "Bojonggede",
+    "ref": "BJD",
+    "operator": "KAI Commuter",
+    "network": "KAI Commuter",
+    "lat": -6.493234,
+    "lon": 106.795025
+  },
+  {
+    "name": "Boulevard Selatan",
+    "ref": "",
+    "operator": "PT LRT Jakarta",
+    "network": "LRT Jakarta",
+    "lat": -6.169193,
+    "lon": 106.899873
+  },
+  {
+    "name": "Boulevard Utara Summarecon Mall",
+    "ref": "",
+    "operator": "PT LRT Jakarta",
+    "network": "LRT Jakarta",
+    "lat": -6.159408,
+    "lon": 106.906024
+  },
+  {
+    "name": "Buaran",
+    "ref": "",
+    "operator": "KAI Commuter",
+    "network": "KAI Commuter",
+    "lat": -6.215606,
+    "lon": 106.92316
+  },
+  {
+    "name": "Bundaran HI Bank Jakarta",
+    "ref": "",
+    "operator": "MRT Jakarta",
+    "network": "MRT Jakarta",
+    "lat": -6.191864,
+    "lon": 106.823008
+  },
+  {
+    "name": "Cakung",
+    "ref": "",
+    "operator": "KAI Commuter",
+    "network": "KAI Commuter",
+    "lat": -6.219081,
+    "lon": 106.952479
+  },
+  {
+    "name": "Catang",
+    "ref": "",
+    "operator": "KAI Commuter",
+    "network": "KAI Commuter",
+    "lat": -6.265684,
+    "lon": 106.267894
+  },
+  {
+    "name": "Cawang",
+    "ref": "",
+    "operator": "KAI Commuter",
+    "network": "KAI Commuter",
+    "lat": -6.242073,
+    "lon": 106.858677
+  },
+  {
+    "name": "Cawang",
+    "ref": "",
+    "operator": "PT Kereta Api Indonesia (Persero), Divisi LRT Jabodebek",
+    "network": "LRT Jabodebek",
+    "lat": -6.245907,
+    "lon": 106.87123
+  },
+  {
+    "name": "Cibinong",
+    "ref": "",
+    "operator": "KAI Commuter",
+    "network": "KAI Commuter",
+    "lat": -6.464248,
+    "lon": 106.85252
+  },
+  {
+    "name": "Cibitung",
+    "ref": "",
+    "operator": "KAI Commuter",
+    "network": "KAI Commuter",
+    "lat": -6.261825,
+    "lon": 107.083798
+  },
+  {
+    "name": "Cicayur",
+    "ref": "",
+    "operator": "KAI Commuter",
+    "network": "KAI Commuter",
+    "lat": -6.329683,
+    "lon": 106.618971
+  },
+  {
+    "name": "Cikarang",
+    "ref": "",
+    "operator": "KAI",
+    "network": "KAI",
+    "lat": -6.255314,
+    "lon": 107.145073
+  },
+  {
+    "name": "Cikeusal",
+    "ref": "",
+    "operator": "KAI Commuter",
+    "network": "KAI Commuter",
+    "lat": -6.217058,
+    "lon": 106.244615
+  },
+  {
+    "name": "Cikini",
+    "ref": "",
+    "operator": "KAI Commuter",
+    "network": "KAI Commuter",
+    "lat": -6.198517,
+    "lon": 106.841243
+  },
+  {
+    "name": "Cikoko",
+    "ref": "",
+    "operator": "PT Kereta Api Indonesia (Persero), Divisi LRT Jabodebek",
+    "network": "LRT Jabodebek",
+    "lat": -6.243472,
+    "lon": 106.857072
+  },
+  {
+    "name": "Cikoya",
+    "ref": "",
+    "operator": "KAI Commuter",
+    "network": "KAI Commuter",
+    "lat": -6.335738,
+    "lon": 106.411655
+  },
+  {
+    "name": "Cikunir 1",
+    "ref": "",
+    "operator": "PT Kereta Api Indonesia (Persero), Divisi LRT Jabodebek",
+    "network": "LRT Jabodebek",
+    "lat": -6.2566,
+    "lon": 106.951873
+  },
+  {
+    "name": "Cikunir 2",
+    "ref": "",
+    "operator": "PT Kereta Api Indonesia (Persero), Divisi LRT Jabodebek",
+    "network": "LRT Jabodebek",
+    "lat": -6.25465,
+    "lon": 106.963211
+  },
+  {
+    "name": "Cilebut",
+    "ref": "CLT",
+    "operator": "KAI Commuter",
+    "network": "KAI Commuter",
+    "lat": -6.530724,
+    "lon": 106.800688
+  },
+  {
+    "name": "Cilejit",
+    "ref": "",
+    "operator": "KAI Commuter",
+    "network": "KAI Commuter",
+    "lat": -6.354265,
+    "lon": 106.509643
+  },
+  {
+    "name": "Ciliwung",
+    "ref": "",
+    "operator": "PT Kereta Api Indonesia (Persero), Divisi LRT Jabodebek",
+    "network": "LRT Jabodebek",
+    "lat": -6.243446,
+    "lon": 106.86397
+  },
+  {
+    "name": "Cipete Raya TUKU",
+    "ref": "",
+    "operator": "MRT Jakarta",
+    "network": "MRT Jakarta",
+    "lat": -6.27836,
+    "lon": 106.797316
+  },
+  {
+    "name": "Ciracas",
+    "ref": "",
+    "operator": "PT Kereta Api Indonesia (Persero), Divisi LRT Jabodebek",
+    "network": "LRT Jabodebek",
+    "lat": -6.323769,
+    "lon": 106.886643
+  },
+  {
+    "name": "Cisauk",
+    "ref": "",
+    "operator": "KAI Commuter",
+    "network": "KAI Commuter",
+    "lat": -6.324445,
+    "lon": 106.641626
+  },
+  {
+    "name": "Citayam",
+    "ref": "CTA",
+    "operator": "KAI Commuter",
+    "network": "KAI Commuter",
+    "lat": -6.448824,
+    "lon": 106.802362
+  },
+  {
+    "name": "Citeras",
+    "ref": "",
+    "operator": "KAI Commuter",
+    "network": "KAI Commuter",
+    "lat": -6.335058,
+    "lon": 106.332669
+  },
+  {
+    "name": "Daru",
+    "ref": "",
+    "operator": "KAI Commuter",
+    "network": "KAI Commuter",
+    "lat": -6.33797,
+    "lon": 106.492563
+  },
+  {
+    "name": "Depok",
+    "ref": "DP",
+    "operator": "KAI Commuter",
+    "network": "KAI Commuter",
+    "lat": -6.404826,
+    "lon": 106.817084
+  },
+  {
+    "name": "Depok Baru",
+    "ref": "",
+    "operator": "KAI Commuter",
+    "network": "KAI Commuter",
+    "lat": -6.391129,
+    "lon": 106.821641
+  },
+  {
+    "name": "Dukuh Atas BNI",
+    "ref": "",
+    "operator": "MRT Jakarta",
+    "network": "MRT Jakarta",
+    "lat": -6.200796,
+    "lon": 106.822788
+  },
+  {
+    "name": "Dukuh Atas Bank Syariah Indonesia",
+    "ref": "",
+    "operator": "PT Kereta Api Indonesia (Persero), Divisi LRT Jabodebek",
+    "network": "LRT Jabodebek",
+    "lat": -6.204828,
+    "lon": 106.82553
+  },
+  {
+    "name": "Duren Kalibata",
+    "ref": "",
+    "operator": "KAI Commuter",
+    "network": "KAI Commuter",
+    "lat": -6.255201,
+    "lon": 106.855167
+  },
+  {
+    "name": "Duri",
+    "ref": "",
+    "operator": "KAI Commuter",
+    "network": "KAI Commuter",
+    "lat": -6.155276,
+    "lon": 106.801297
+  },
+  {
+    "name": "Equestrian",
+    "ref": "",
+    "operator": "PT LRT Jakarta",
+    "network": "LRT Jakarta",
+    "lat": -6.183553,
+    "lon": 106.891354
+  },
+  {
+    "name": "Fatmawati Indomaret",
+    "ref": "",
+    "operator": "MRT Jakarta",
+    "network": "MRT Jakarta",
+    "lat": -6.292451,
+    "lon": 106.792464
+  },
+  {
+    "name": "Gambir",
+    "ref": "",
+    "operator": "KAI",
+    "network": "KAI",
+    "lat": -6.176655,
+    "lon": 106.830647
+  },
+  {
+    "name": "Gang Sentiong",
+    "ref": "",
+    "operator": "KAI Commuter",
+    "network": "KAI Commuter",
+    "lat": -6.186038,
+    "lon": 106.850763
+  },
+  {
+    "name": "Gondangdia",
+    "ref": "",
+    "operator": "KAI Commuter",
+    "network": "KAI Commuter",
+    "lat": -6.185911,
+    "lon": 106.832566
+  },
+  {
+    "name": "Grogol",
+    "ref": "",
+    "operator": "KAI Commuter",
+    "network": "KAI Commuter",
+    "lat": -6.162035,
+    "lon": 106.78961
+  },
+  {
+    "name": "Haji Nawi",
+    "ref": "",
+    "operator": "MRT Jakarta",
+    "network": "MRT Jakarta",
+    "lat": -6.266695,
+    "lon": 106.797326
+  },
+  {
+    "name": "Halim",
+    "ref": "",
+    "operator": "PT KCIC",
+    "network": "Whoosh",
+    "lat": -6.245635,
+    "lon": 106.884488
+  },
+  {
+    "name": "Halim",
+    "ref": "",
+    "operator": "PT Kereta Api Indonesia (Persero), Divisi LRT Jabodebek",
+    "network": "LRT Jabodebek",
+    "lat": -6.245866,
+    "lon": 106.887287
+  },
+  {
+    "name": "Harjamukti",
+    "ref": "",
+    "operator": "PT Kereta Api Indonesia (Persero), Divisi LRT Jabodebek",
+    "network": "LRT Jabodebek",
+    "lat": -6.373893,
+    "lon": 106.89567
+  },
+  {
+    "name": "Istora Mandiri",
+    "ref": "",
+    "operator": "MRT Jakarta",
+    "network": "MRT Jakarta",
+    "lat": -6.22239,
+    "lon": 106.808623
+  },
+  {
+    "name": "Jakarta Gudang",
+    "ref": "",
+    "operator": "KAI",
+    "network": "KAI",
+    "lat": -6.133403,
+    "lon": 106.819216
+  },
+  {
+    "name": "Jakarta International Stadium",
+    "ref": "",
+    "operator": "KAI Commuter",
+    "network": "KAI Commuter",
+    "lat": -6.122821,
+    "lon": 106.86136
+  },
+  {
+    "name": "Jakarta Kota",
+    "ref": "",
+    "operator": "KAI",
+    "network": "KAI",
+    "lat": -6.137583,
+    "lon": 106.81462
+  },
+  {
+    "name": "Jambu Baru",
+    "ref": "",
+    "operator": "KAI Commuter",
+    "network": "KAI Commuter",
+    "lat": -6.302998,
+    "lon": 106.260485
+  },
+  {
+    "name": "Jatake",
+    "ref": "",
+    "operator": "KAI Commuter",
+    "network": "KAI Commuter",
+    "lat": -6.334994,
+    "lon": 106.606613
+  },
+  {
+    "name": "Jatibening Baru",
+    "ref": "",
+    "operator": "PT Kereta Api Indonesia (Persero), Divisi LRT Jabodebek",
+    "network": "LRT Jabodebek",
+    "lat": -6.257748,
+    "lon": 106.92792
+  },
+  {
+    "name": "Jatimulya",
+    "ref": "",
+    "operator": "PT Kereta Api Indonesia (Persero), Divisi LRT Jabodebek",
+    "network": "LRT Jabodebek",
+    "lat": -6.264108,
+    "lon": 107.02167
+  },
+  {
+    "name": "Jatinegara",
+    "ref": "",
+    "operator": "KAI",
+    "network": "KAI",
+    "lat": -6.214925,
+    "lon": 106.870339
+  },
+  {
+    "name": "Jayakarta",
+    "ref": "",
+    "operator": "KAI Commuter",
+    "network": "KAI Commuter",
+    "lat": -6.141339,
+    "lon": 106.823084
+  },
+  {
+    "name": "Juanda",
+    "ref": "",
+    "operator": "KAI Commuter",
+    "network": "KAI Commuter",
+    "lat": -6.166675,
+    "lon": 106.830461
+  },
+  {
+    "name": "Jurangmangu",
+    "ref": "",
+    "operator": "KAI Commuter",
+    "network": "KAI Commuter",
+    "lat": -6.288582,
+    "lon": 106.729146
+  },
+  {
+    "name": "Kalideres",
+    "ref": "",
+    "operator": "KAI Commuter",
+    "network": "KAI Commuter",
+    "lat": -6.165966,
+    "lon": 106.703728
+  },
+  {
+    "name": "Kampung Bandan",
+    "ref": "",
+    "operator": "KAI Commuter",
+    "network": "KAI Commuter",
+    "lat": -6.132702,
+    "lon": 106.828487
+  },
+  {
+    "name": "Kampung Rambutan",
+    "ref": "",
+    "operator": "PT Kereta Api Indonesia (Persero), Divisi LRT Jabodebek",
+    "network": "LRT Jabodebek",
+    "lat": -6.309549,
+    "lon": 106.88438
+  },
+  {
+    "name": "Kebayoran",
+    "ref": "",
+    "operator": "KAI Commuter",
+    "network": "KAI Commuter",
+    "lat": -6.23723,
+    "lon": 106.782534
+  },
+  {
+    "name": "Kelapa Gading",
+    "ref": "",
+    "operator": "PT LRT Jakarta",
+    "network": "LRT Jakarta",
+    "lat": -6.157433,
+    "lon": 106.914208
+  },
+  {
+    "name": "Kemayoran",
+    "ref": "",
+    "operator": "KAI Commuter",
+    "network": "KAI Commuter",
+    "lat": -6.161678,
+    "lon": 106.84152
+  },
+  {
+    "name": "Klender",
+    "ref": "",
+    "operator": "KAI Commuter",
+    "network": "KAI Commuter",
+    "lat": -6.213319,
+    "lon": 106.899413
+  },
+  {
+    "name": "Klender Baru",
+    "ref": "",
+    "operator": "KAI Commuter",
+    "network": "KAI Commuter",
+    "lat": -6.217659,
+    "lon": 106.940183
+  },
+  {
+    "name": "Kramat",
+    "ref": "",
+    "operator": "KAI Commuter",
+    "network": "KAI Commuter",
+    "lat": -6.193566,
+    "lon": 106.85645
+  },
+  {
+    "name": "Kranji",
+    "ref": "",
+    "operator": "KAI Commuter",
+    "network": "KAI Commuter",
+    "lat": -6.224513,
+    "lon": 106.979827
+  },
+  {
+    "name": "Kuningan",
+    "ref": "",
+    "operator": "PT Kereta Api Indonesia (Persero), Divisi LRT Jabodebek",
+    "network": "LRT Jabodebek",
+    "lat": -6.228773,
+    "lon": 106.833203
+  },
+  {
+    "name": "Lebak Bulus Bank Syariah Indonesia",
+    "ref": "",
+    "operator": "MRT Jakarta",
+    "network": "MRT Jakarta",
+    "lat": -6.289274,
+    "lon": 106.774935
+  },
+  {
+    "name": "Lemahabang",
+    "ref": "",
+    "operator": "KAI Commuter",
+    "network": "KAI Commuter",
+    "lat": -6.270684,
+    "lon": 107.179632
+  },
+  {
+    "name": "Lenteng Agung",
+    "ref": "",
+    "operator": "KAI Commuter",
+    "network": "KAI Commuter",
+    "lat": -6.330308,
+    "lon": 106.834679
+  },
+  {
+    "name": "Maja",
+    "ref": "",
+    "operator": "KAI Commuter",
+    "network": "KAI Commuter",
+    "lat": -6.332503,
+    "lon": 106.396479
+  },
+  {
+    "name": "Mangga Besar",
+    "ref": "",
+    "operator": "KAI Commuter",
+    "network": "KAI Commuter",
+    "lat": -6.149797,
+    "lon": 106.826994
+  },
+  {
+    "name": "Manggarai",
+    "ref": "",
+    "operator": "KAI Commuter",
+    "network": "KAI Commuter",
+    "lat": -6.21017,
+    "lon": 106.849935
+  },
+  {
+    "name": "Manggarai",
+    "ref": "",
+    "operator": "LRT Jakarta",
+    "network": "LRT Jakarta",
+    "lat": -6.208654,
+    "lon": 106.845668
+  },
+  {
+    "name": "Matraman",
+    "ref": "",
+    "operator": "KAI Commuter",
+    "network": "KAI Commuter",
+    "lat": -6.212567,
+    "lon": 106.859753
+  },
+  {
+    "name": "Matraman",
+    "ref": "",
+    "operator": "LRT Jakarta",
+    "network": "LRT Jakarta",
+    "lat": -6.195077,
+    "lon": 106.859983
+  },
+  {
+    "name": "Metland Telagamurni",
+    "ref": "",
+    "operator": "KAI Commuter",
+    "network": "KAI Commuter",
+    "lat": -6.257474,
+    "lon": 107.111227
+  },
+  {
+    "name": "Nambo",
+    "ref": "",
+    "operator": "KAI Commuter",
+    "network": "KAI Commuter",
+    "lat": -6.466282,
+    "lon": 106.906269
+  },
+  {
+    "name": "Palmerah",
+    "ref": "",
+    "operator": "KAI Commuter",
+    "network": "KAI Commuter",
+    "lat": -6.20792,
+    "lon": 106.797232
+  },
+  {
+    "name": "Pancoran",
+    "ref": "",
+    "operator": "PT Kereta Api Indonesia (Persero), Divisi LRT Jabodebek",
+    "network": "LRT Jabodebek",
+    "lat": -6.242141,
+    "lon": 106.838515
+  },
+  {
+    "name": "Parungpanjang",
+    "ref": "",
+    "operator": "KAI Commuter",
+    "network": "KAI Commuter",
+    "lat": -6.344344,
+    "lon": 106.569846
+  },
+  {
+    "name": "Pasar Minggu",
+    "ref": "",
+    "operator": "KAI Commuter",
+    "network": "KAI Commuter",
+    "lat": -6.283332,
+    "lon": 106.844856
+  },
+  {
+    "name": "Pasar Minggu Baru",
+    "ref": "",
+    "operator": "KAI Commuter",
+    "network": "KAI Commuter",
+    "lat": -6.262798,
+    "lon": 106.851796
+  },
+  {
+    "name": "Pasar Senen",
+    "ref": "",
+    "operator": "KAI",
+    "network": "KAI",
+    "lat": -6.174423,
+    "lon": 106.844574
+  },
+  {
+    "name": "Pesing",
+    "ref": "",
+    "operator": "KAI Commuter",
+    "network": "KAI Commuter",
+    "lat": -6.161252,
+    "lon": 106.771908
+  },
+  {
+    "name": "Pondok Cina",
+    "ref": "",
+    "operator": "KAI Commuter",
+    "network": "KAI Commuter",
+    "lat": -6.369059,
+    "lon": 106.832084
+  },
+  {
+    "name": "Pondok Jati",
+    "ref": "",
+    "operator": "KAI Commuter",
+    "network": "KAI Commuter",
+    "lat": -6.209124,
+    "lon": 106.862342
+  },
+  {
+    "name": "Pondok Rajeg",
+    "ref": "",
+    "operator": "KAI Commuter",
+    "network": "KAI Commuter",
+    "lat": -6.460783,
+    "lon": 106.824296
+  },
+  {
+    "name": "Pondok Ranji",
+    "ref": "",
+    "operator": "KAI Commuter",
+    "network": "KAI Commuter",
+    "lat": -6.276683,
+    "lon": 106.744693
+  },
+  {
+    "name": "Poris",
+    "ref": "",
+    "operator": "KAI Commuter",
+    "network": "KAI Commuter",
+    "lat": -6.169735,
+    "lon": 106.680752
+  },
+  {
+    "name": "Pramuka",
+    "ref": "",
+    "operator": "LRT Jakarta",
+    "network": "LRT Jakarta",
+    "lat": -6.192012,
+    "lon": 106.87074
+  },
+  {
+    "name": "Proklamasi",
+    "ref": "",
+    "operator": "LRT Jakarta",
+    "network": "LRT Jakarta",
+    "lat": -6.202116,
+    "lon": 106.850214
+  },
+  {
+    "name": "Pulomas",
+    "ref": "",
+    "operator": "PT LRT Jakarta",
+    "network": "LRT Jakarta",
+    "lat": -6.17731,
+    "lon": 106.893393
+  },
+  {
+    "name": "Rajawali",
+    "ref": "",
+    "operator": "KAI Commuter",
+    "network": "KAI Commuter",
+    "lat": -6.145087,
+    "lon": 106.836813
+  },
+  {
+    "name": "Rangkasbitung",
+    "ref": "",
+    "operator": "KAI Commuter",
+    "network": "KAI Commuter",
+    "lat": -6.352779,
+    "lon": 106.251525
+  },
+  {
+    "name": "Rasuna Said",
+    "ref": "",
+    "operator": "PT Kereta Api Indonesia (Persero), Divisi LRT Jabodebek",
+    "network": "LRT Jabodebek",
+    "lat": -6.221609,
+    "lon": 106.832237
+  },
+  {
+    "name": "Rawa Buaya",
+    "ref": "",
+    "operator": "KAI Commuter",
+    "network": "KAI Commuter",
+    "lat": -6.162744,
+    "lon": 106.722754
+  },
+  {
+    "name": "Rawa Buntu",
+    "ref": "",
+    "operator": "KAI Commuter",
+    "network": "KAI Commuter",
+    "lat": -6.314884,
+    "lon": 106.676152
+  },
+  {
+    "name": "Rawamangun",
+    "ref": "",
+    "operator": "LRT Jakarta",
+    "network": "LRT Jakarta",
+    "lat": -6.193139,
+    "lon": 106.882505
+  },
+  {
+    "name": "Sawah Besar",
+    "ref": "",
+    "operator": "KAI Commuter",
+    "network": "KAI Commuter",
+    "lat": -6.160667,
+    "lon": 106.827643
+  },
+  {
+    "name": "Senayan Mastercard",
+    "ref": "",
+    "operator": "MRT Jakarta",
+    "network": "MRT Jakarta",
+    "lat": -6.226734,
+    "lon": 106.802493
+  },
+  {
+    "name": "Serpong",
+    "ref": "",
+    "operator": "KAI Commuter",
+    "network": "KAI Commuter",
+    "lat": -6.320153,
+    "lon": 106.665584
+  },
+  {
+    "name": "Setiabudi",
+    "ref": "",
+    "operator": "PT Kereta Api Indonesia (Persero), Divisi LRT Jabodebek",
+    "network": "LRT Jabodebek",
+    "lat": -6.209322,
+    "lon": 106.830234
+  },
+  {
+    "name": "Setiabudi Astra",
+    "ref": "",
+    "operator": "MRT Jakarta",
+    "network": "MRT Jakarta",
+    "lat": -6.209065,
+    "lon": 106.821695
+  },
+  {
+    "name": "Sudimara",
+    "ref": "",
+    "operator": "KAI Commuter",
+    "network": "KAI Commuter",
+    "lat": -6.296844,
+    "lon": 106.712647
+  },
+  {
+    "name": "Sudirman",
+    "ref": "",
+    "operator": "KAI Commuter",
+    "network": "KAI Commuter",
+    "lat": -6.202408,
+    "lon": 106.823449
+  },
+  {
+    "name": "Taman Kota",
+    "ref": "",
+    "operator": "KAI Commuter",
+    "network": "KAI Commuter",
+    "lat": -6.158627,
+    "lon": 106.756573
+  },
+  {
+    "name": "Taman Mini",
+    "ref": "",
+    "operator": "PT Kereta Api Indonesia (Persero), Divisi LRT Jabodebek",
+    "network": "LRT Jabodebek",
+    "lat": -6.292909,
+    "lon": 106.880558
+  },
+  {
+    "name": "Tambun",
+    "ref": "",
+    "operator": "KAI Commuter",
+    "network": "KAI Commuter",
+    "lat": -6.25855,
+    "lon": 107.055804
+  },
+  {
+    "name": "Tanah Abang",
+    "ref": "",
+    "operator": "KAI Commuter",
+    "network": "KAI Commuter",
+    "lat": -6.185713,
+    "lon": 106.810894
+  },
+  {
+    "name": "Tanah Tinggi",
+    "ref": "",
+    "operator": "KAI Commuter",
+    "network": "KAI Commuter",
+    "lat": -6.17517,
+    "lon": 106.64671
+  },
+  {
+    "name": "Tangerang",
+    "ref": "",
+    "operator": "KAI Commuter",
+    "network": "KAI Commuter",
+    "lat": -6.176975,
+    "lon": 106.632011
+  },
+  {
+    "name": "Tanjung Barat",
+    "ref": "",
+    "operator": "KAI Commuter",
+    "network": "KAI Commuter",
+    "lat": -6.308041,
+    "lon": 106.838949
+  },
+  {
+    "name": "Tanjung Priuk",
+    "ref": "",
+    "operator": "KAI Commuter",
+    "network": "KAI Commuter",
+    "lat": -6.110691,
+    "lon": 106.881498
+  },
+  {
+    "name": "Tebet",
+    "ref": "",
+    "operator": "KAI Commuter",
+    "network": "KAI Commuter",
+    "lat": -6.226398,
+    "lon": 106.858439
+  },
+  {
+    "name": "Tenjo",
+    "ref": "",
+    "operator": "KAI Commuter",
+    "network": "KAI Commuter",
+    "lat": -6.327318,
+    "lon": 106.461659
+  },
+  {
+    "name": "Terminal 1",
+    "ref": "",
+    "operator": "Injourney Airports",
+    "network": "Kalayang Bandar Udara",
+    "lat": -6.130291,
+    "lon": 106.655816
+  },
+  {
+    "name": "Terminal 2",
+    "ref": "",
+    "operator": "Injourney Airports",
+    "network": "Kalayang Bandar Udara",
+    "lat": -6.123135,
+    "lon": 106.653021
+  },
+  {
+    "name": "Terminal 3",
+    "ref": "",
+    "operator": "Injourney Airports",
+    "network": "Kalayang Bandar Udara",
+    "lat": -6.11948,
+    "lon": 106.665914
+  },
+  {
+    "name": "Tigaraksa",
+    "ref": "",
+    "operator": "KAI Commuter",
+    "network": "KAI Commuter",
+    "lat": -6.328836,
+    "lon": 106.43406
+  },
+  {
+    "name": "Universitas Indonesia",
+    "ref": "",
+    "operator": "KAI Commuter",
+    "network": "KAI Commuter",
+    "lat": -6.360431,
+    "lon": 106.831782
+  },
+  {
+    "name": "Universitas Pancasila",
+    "ref": "",
+    "operator": "KAI Commuter",
+    "network": "KAI Commuter",
+    "lat": -6.339345,
+    "lon": 106.834263
+  },
+  {
+    "name": "Velodrome",
+    "ref": "",
+    "operator": "PT LRT Jakarta",
+    "network": "LRT Jakarta",
+    "lat": -6.19213,
+    "lon": 106.891184
+  },
+  {
+    "name": "Walantaka",
+    "ref": "",
+    "operator": "KAI Commuter",
+    "network": "KAI Commuter",
+    "lat": -6.155483,
+    "lon": 106.218737
+  }
+]
